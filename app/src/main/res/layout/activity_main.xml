@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Introduce tu nombre:"
+        android:textSize="18sp" />
+
+    <EditText
+        android:id="@+id/etNombre_GGA"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre del piloto" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Nivel de dificultad:"
+        android:textSize="18sp" />
+
+    <RadioGroup
+        android:id="@+id/rgDificultad_GGA"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <RadioButton
+            android:id="@+id/rbNivel1_GGA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nivel 1 (Normal)"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/rbNivel2_GGA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nivel 2 (Naves enemigas disparan)" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnJugar_GGA"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="JUGAR"
+        android:onClick="iniciarJuego_GGA" />
+</LinearLayout>
